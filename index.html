@@ -1,0 +1,1705 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+    <title>Sayali's Cutoff Prediction – JEE Mains 2025 Maharashtra</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --bg-primary: #f0f2f5;
+        --bg-secondary: #fff;
+        --bg-card: #fff;
+        --text-primary: #1a1a2e;
+        --text-secondary: #555;
+        --accent: #4361ee;
+        --accent-hover: #3a56d4;
+        --accent-light: #e8ecfd;
+        --border: #e2e8f0;
+        --shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+        --shadow-hover: 0 8px 24px rgba(0, 0, 0, 0.12);
+        --radius: 12px;
+        --radius-sm: 8px;
+        --green: #10b981;
+        --red: #ef4444;
+        --orange: #f59e0b;
+        --transition: all 0.3s ease;
+        font-family:
+          "Inter",
+          system-ui,
+          -apple-system,
+          sans-serif;
+      }
+      [data-theme="dark"] {
+        --bg-primary: #0f172a;
+        --bg-secondary: #1e293b;
+        --bg-card: #1e293b;
+        --text-primary: #f1f5f9;
+        --text-secondary: #94a3b8;
+        --accent: #818cf8;
+        --accent-hover: #6366f1;
+        --accent-light: #1e1b4b;
+        --border: #334155;
+        --shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+        --shadow-hover: 0 8px 24px rgba(0, 0, 0, 0.4);
+      }
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      body {
+        background: var(--bg-primary);
+        color: var(--text-primary);
+        min-height: 100vh;
+        transition: var(--transition);
+      }
+      a {
+        text-decoration: none;
+        color: inherit;
+      }
+      ::-webkit-scrollbar {
+        width: 8px;
+      }
+      ::-webkit-scrollbar-track {
+        background: var(--bg-primary);
+      }
+      ::-webkit-scrollbar-thumb {
+        background: var(--border);
+        border-radius: 4px;
+      }
+      ::-webkit-scrollbar-thumb:hover {
+        background: var(--accent);
+      }
+      @keyframes fadeInUp {
+        from {
+          opacity: 0;
+          transform: translateY(20px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+      @keyframes pulse {
+        0%,
+        100% {
+          opacity: 1;
+        }
+        50% {
+          opacity: 0.5;
+        }
+      }
+      .fade-in {
+        animation: fadeInUp 0.4s ease forwards;
+      }
+
+      /* ---- Navbar ---- */
+      .navbar {
+        background: var(--bg-secondary);
+        border-bottom: 1px solid var(--border);
+        padding: 0 24px;
+        position: sticky;
+        top: 0;
+        z-index: 100;
+        box-shadow: var(--shadow);
+      }
+      .navbar-inner {
+        max-width: 1280px;
+        margin: 0 auto;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        height: 64px;
+        gap: 16px;
+      }
+      .navbar-brand {
+        font-weight: 800;
+        font-size: 1.15rem;
+        color: var(--accent);
+        white-space: nowrap;
+        cursor: pointer;
+      }
+      .navbar-brand span {
+        color: var(--text-primary);
+      }
+      .navbar-links {
+        display: flex;
+        gap: 6px;
+      }
+      .navbar-links button {
+        padding: 8px 16px;
+        border-radius: var(--radius-sm);
+        font-weight: 500;
+        font-size: 0.9rem;
+        transition: var(--transition);
+        color: var(--text-secondary);
+        background: none;
+        border: none;
+        cursor: pointer;
+        font-family: inherit;
+      }
+      .navbar-links button:hover,
+      .navbar-links button.active {
+        background: var(--accent-light);
+        color: var(--accent);
+      }
+      .navbar-actions {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+      }
+
+      /* Theme Toggle */
+      .theme-toggle {
+        background: var(--bg-primary);
+        border: 1px solid var(--border);
+        border-radius: 20px;
+        width: 44px;
+        height: 24px;
+        cursor: pointer;
+        position: relative;
+        transition: var(--transition);
+      }
+      .theme-toggle .knob {
+        width: 18px;
+        height: 18px;
+        border-radius: 50%;
+        background: var(--accent);
+        position: absolute;
+        top: 2px;
+        left: 2px;
+        transition: var(--transition);
+      }
+      .theme-toggle.dark .knob {
+        left: 22px;
+      }
+
+      /* Filter Bar */
+      .filter-bar {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+        margin-bottom: 24px;
+        align-items: center;
+      }
+      .filter-group {
+        display: flex;
+        gap: 6px;
+        flex-wrap: wrap;
+      }
+      .filter-btn {
+        padding: 8px 18px;
+        border-radius: 20px;
+        border: 1px solid var(--border);
+        background: var(--bg-secondary);
+        color: var(--text-secondary);
+        font-size: 0.85rem;
+        font-weight: 500;
+        cursor: pointer;
+        transition: var(--transition);
+        font-family: inherit;
+      }
+      .filter-btn:hover {
+        border-color: var(--accent);
+        color: var(--accent);
+      }
+      .filter-btn.active {
+        background: var(--accent);
+        color: #fff;
+        border-color: var(--accent);
+      }
+
+      /* Search */
+      .search-box {
+        flex: 1;
+        min-width: 200px;
+        position: relative;
+      }
+      .search-box input {
+        width: 100%;
+        padding: 10px 16px 10px 40px;
+        border-radius: 20px;
+        border: 1px solid var(--border);
+        background: var(--bg-secondary);
+        color: var(--text-primary);
+        font-size: 0.9rem;
+        outline: none;
+        transition: var(--transition);
+        font-family: inherit;
+      }
+      .search-box input:focus {
+        border-color: var(--accent);
+        box-shadow: 0 0 0 3px rgba(67, 97, 238, 0.15);
+      }
+      .search-icon {
+        position: absolute;
+        left: 14px;
+        top: 50%;
+        transform: translateY(-50%);
+        color: var(--text-secondary);
+        font-size: 0.85rem;
+        pointer-events: none;
+      }
+
+      /* Rank Input */
+      .rank-input-group {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+      }
+      .rank-input-group input {
+        width: 120px;
+        padding: 8px 14px;
+        border-radius: 20px;
+        border: 1px solid var(--border);
+        background: var(--bg-secondary);
+        color: var(--text-primary);
+        font-size: 0.85rem;
+        outline: none;
+        transition: var(--transition);
+        font-family: inherit;
+      }
+      .rank-input-group input:focus {
+        border-color: var(--accent);
+      }
+      .rank-input-group label {
+        font-size: 0.85rem;
+        font-weight: 500;
+        color: var(--text-secondary);
+        white-space: nowrap;
+      }
+
+      /* Sort */
+      .sort-select {
+        padding: 8px 14px;
+        border-radius: 20px;
+        border: 1px solid var(--border);
+        background: var(--bg-secondary);
+        color: var(--text-primary);
+        font-size: 0.85rem;
+        outline: none;
+        cursor: pointer;
+        font-family: inherit;
+      }
+
+      /* College Grid */
+      .college-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(380px, 1fr));
+        gap: 20px;
+      }
+
+      /* College Card */
+      .college-card {
+        background: var(--bg-card);
+        border: 1px solid var(--border);
+        border-radius: var(--radius);
+        padding: 20px;
+        transition: var(--transition);
+        animation: fadeInUp 0.4s ease forwards;
+      }
+      .college-card:hover {
+        box-shadow: var(--shadow-hover);
+        transform: translateY(-2px);
+      }
+      .card-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+        margin-bottom: 12px;
+      }
+      .card-header h3 {
+        font-size: 1rem;
+        font-weight: 700;
+        line-height: 1.3;
+        flex: 1;
+        margin-right: 8px;
+      }
+      .card-meta {
+        display: flex;
+        gap: 8px;
+        margin-bottom: 14px;
+        flex-wrap: wrap;
+      }
+      .badge {
+        padding: 3px 10px;
+        border-radius: 12px;
+        font-size: 0.72rem;
+        font-weight: 600;
+        text-transform: uppercase;
+        letter-spacing: 0.5px;
+      }
+      .badge-city {
+        background: #e0f2fe;
+        color: #0369a1;
+      }
+      [data-theme="dark"] .badge-city {
+        background: #0c4a6e;
+        color: #7dd3fc;
+      }
+      .badge-type {
+        background: #f0fdf4;
+        color: #15803d;
+      }
+      [data-theme="dark"] .badge-type {
+        background: #14532d;
+        color: #86efac;
+      }
+
+      .fav-btn {
+        background: none;
+        border: none;
+        font-size: 1.3rem;
+        cursor: pointer;
+        transition: var(--transition);
+        line-height: 1;
+      }
+      .fav-btn:hover {
+        transform: scale(1.2);
+      }
+
+      .branch-table {
+        width: 100%;
+        border-collapse: collapse;
+        font-size: 0.82rem;
+        margin-top: 4px;
+      }
+      .branch-table th {
+        text-align: left;
+        padding: 6px 8px;
+        border-bottom: 2px solid var(--border);
+        color: var(--text-secondary);
+        font-weight: 600;
+        font-size: 0.75rem;
+        text-transform: uppercase;
+        letter-spacing: 0.5px;
+      }
+      .branch-table td {
+        padding: 6px 8px;
+        border-bottom: 1px solid var(--border);
+        vertical-align: middle;
+      }
+      .branch-table tr:last-child td {
+        border-bottom: none;
+      }
+      .branch-table tr:hover td {
+        background: var(--accent-light);
+      }
+      .cutoff-val {
+        font-weight: 600;
+        font-variant-numeric: tabular-nums;
+      }
+      .cutoff-gen {
+        color: var(--accent);
+      }
+      .cutoff-obc {
+        color: var(--green);
+      }
+      .eligible-tag {
+        display: inline-block;
+        padding: 1px 7px;
+        border-radius: 8px;
+        font-size: 0.7rem;
+        font-weight: 600;
+      }
+      .eligible-yes {
+        background: #d1fae5;
+        color: #065f46;
+      }
+      [data-theme="dark"] .eligible-yes {
+        background: #064e3b;
+        color: #6ee7b7;
+      }
+      .eligible-no {
+        background: #fee2e2;
+        color: #991b1b;
+      }
+      [data-theme="dark"] .eligible-no {
+        background: #7f1d1d;
+        color: #fca5a5;
+      }
+
+      /* Stats Row */
+      .stats-row {
+        display: flex;
+        gap: 16px;
+        margin-bottom: 24px;
+        flex-wrap: wrap;
+      }
+      .stat-card {
+        background: var(--bg-secondary);
+        border: 1px solid var(--border);
+        border-radius: var(--radius-sm);
+        padding: 16px 20px;
+        flex: 1;
+        min-width: 140px;
+        text-align: center;
+      }
+      .stat-card .stat-num {
+        font-size: 1.8rem;
+        font-weight: 800;
+        color: var(--accent);
+      }
+      .stat-card .stat-label {
+        font-size: 0.8rem;
+        color: var(--text-secondary);
+        margin-top: 2px;
+      }
+
+      /* Section Title */
+      .section-title {
+        font-size: 1.4rem;
+        font-weight: 700;
+        margin-bottom: 20px;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        flex-wrap: wrap;
+      }
+      .section-subtitle {
+        font-size: 0.85rem;
+        color: var(--text-secondary);
+        font-weight: 400;
+      }
+
+      /* Chart Container */
+      .chart-container {
+        background: var(--bg-secondary);
+        border: 1px solid var(--border);
+        border-radius: var(--radius);
+        padding: 24px;
+        margin-bottom: 24px;
+        overflow-x: auto;
+      }
+      .chart-title {
+        font-size: 1rem;
+        font-weight: 600;
+        margin-bottom: 16px;
+      }
+      .chart-bar-row {
+        display: flex;
+        align-items: center;
+        margin-bottom: 8px;
+        gap: 8px;
+      }
+      .chart-bar-label {
+        width: 200px;
+        font-size: 0.78rem;
+        text-align: right;
+        flex-shrink: 0;
+        color: var(--text-secondary);
+        overflow: hidden;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+      }
+      .chart-bar-track {
+        flex: 1;
+        height: 24px;
+        background: var(--bg-primary);
+        border-radius: 4px;
+        position: relative;
+        overflow: hidden;
+      }
+      .chart-bar-fill {
+        height: 100%;
+        border-radius: 4px;
+        transition: width 0.6s ease;
+        display: flex;
+        align-items: center;
+        padding-left: 8px;
+        font-size: 0.7rem;
+        font-weight: 600;
+        color: #fff;
+        min-width: fit-content;
+      }
+      .chart-bar-fill.gen {
+        background: var(--accent);
+      }
+      .chart-bar-fill.obc {
+        background: var(--green);
+      }
+      .chart-bar-fill.eligible {
+        background: var(--green);
+      }
+      .chart-bar-fill.maybe {
+        background: var(--orange);
+      }
+      .chart-legend {
+        display: flex;
+        gap: 16px;
+        margin-bottom: 12px;
+        font-size: 0.8rem;
+      }
+      .chart-legend-item {
+        display: flex;
+        align-items: center;
+        gap: 6px;
+      }
+      .chart-legend-dot {
+        width: 12px;
+        height: 12px;
+        border-radius: 3px;
+      }
+      .chart-ref-line {
+        position: absolute;
+        top: 0;
+        bottom: 0;
+        width: 2px;
+        background: var(--red);
+        z-index: 2;
+      }
+      .chart-ref-label {
+        position: absolute;
+        top: -18px;
+        font-size: 0.65rem;
+        color: var(--red);
+        white-space: nowrap;
+        font-weight: 600;
+      }
+
+      /* Predictor Form */
+      .predictor-form {
+        background: var(--bg-secondary);
+        border: 1px solid var(--border);
+        border-radius: var(--radius);
+        padding: 24px;
+        margin-bottom: 24px;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 16px;
+        align-items: flex-end;
+      }
+      .predictor-form .form-group {
+        display: flex;
+        flex-direction: column;
+        gap: 6px;
+      }
+      .predictor-form label {
+        font-size: 0.85rem;
+        font-weight: 600;
+        color: var(--text-secondary);
+      }
+      .predictor-form input,
+      .predictor-form select {
+        padding: 10px 16px;
+        border-radius: var(--radius-sm);
+        border: 1px solid var(--border);
+        background: var(--bg-card);
+        color: var(--text-primary);
+        font-size: 0.9rem;
+        outline: none;
+        min-width: 180px;
+        font-family: inherit;
+      }
+      .predictor-form input:focus,
+      .predictor-form select:focus {
+        border-color: var(--accent);
+      }
+      .btn-predict {
+        padding: 10px 28px;
+        border-radius: var(--radius-sm);
+        border: none;
+        background: var(--accent);
+        color: #fff;
+        font-weight: 600;
+        font-size: 0.9rem;
+        cursor: pointer;
+        transition: var(--transition);
+        font-family: inherit;
+      }
+      .btn-predict:hover {
+        background: var(--accent-hover);
+        transform: translateY(-1px);
+      }
+
+      .results-summary {
+        background: var(--bg-secondary);
+        border: 1px solid var(--border);
+        border-radius: var(--radius);
+        padding: 20px;
+        margin-bottom: 20px;
+        text-align: center;
+      }
+      .results-summary .big-num {
+        font-size: 2.5rem;
+        font-weight: 800;
+        color: var(--accent);
+      }
+
+      /* Compare */
+      .compare-selector {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+        margin-bottom: 24px;
+        align-items: flex-end;
+      }
+      .compare-selector select {
+        padding: 10px 16px;
+        border-radius: var(--radius-sm);
+        border: 1px solid var(--border);
+        background: var(--bg-secondary);
+        color: var(--text-primary);
+        font-size: 0.9rem;
+        outline: none;
+        min-width: 280px;
+        font-family: inherit;
+      }
+
+      /* Empty State */
+      .empty-state {
+        text-align: center;
+        padding: 60px 20px;
+        color: var(--text-secondary);
+      }
+      .empty-state .emoji {
+        font-size: 3rem;
+        margin-bottom: 12px;
+      }
+      .empty-state p {
+        font-size: 1rem;
+      }
+
+      /* Main Content */
+      .main-content {
+        max-width: 1280px;
+        margin: 0 auto;
+        padding: 24px 20px 60px;
+        width: 100%;
+      }
+
+      /* Nav Toggle */
+      .nav-toggle {
+        display: none;
+        background: none;
+        border: none;
+        font-size: 1.5rem;
+        color: var(--text-primary);
+        cursor: pointer;
+      }
+
+      /* Loading */
+      .loading-shimmer {
+        animation: pulse 1.5s infinite;
+      }
+
+      /* Responsive */
+      @media (max-width: 768px) {
+        .navbar-inner {
+          flex-wrap: wrap;
+          height: auto;
+          padding: 12px 0;
+        }
+        .navbar-links {
+          display: none;
+          width: 100%;
+          flex-direction: column;
+          gap: 4px;
+          padding-top: 8px;
+        }
+        .navbar-links.open {
+          display: flex;
+        }
+        .nav-toggle {
+          display: block;
+        }
+        .college-grid {
+          grid-template-columns: 1fr;
+        }
+        .filter-bar {
+          flex-direction: column;
+          align-items: stretch;
+        }
+        .filter-group {
+          flex-wrap: wrap;
+        }
+        .compare-selector {
+          flex-direction: column;
+        }
+        .compare-selector select {
+          min-width: 100%;
+        }
+        .stats-row {
+          flex-direction: column;
+        }
+        .predictor-form {
+          flex-direction: column;
+        }
+        .predictor-form input,
+        .predictor-form select {
+          min-width: 100%;
+        }
+        .chart-bar-label {
+          width: 120px;
+          font-size: 0.7rem;
+        }
+      }
+      @media (max-width: 480px) {
+        .main-content {
+          padding: 16px 12px 40px;
+        }
+        .college-card {
+          padding: 14px;
+        }
+        .branch-table {
+          font-size: 0.75rem;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+
+    <script
+      crossorigin
+      src="https://unpkg.com/react@18/umd/react.production.min.js"
+    ></script>
+    <script
+      crossorigin
+      src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js"
+    ></script>
+    <script type="module">
+      import htm from "https://unpkg.com/htm@3?module";
+      const html = htm.bind(React.createElement);
+      const {
+        useState,
+        useEffect,
+        useMemo,
+        createContext,
+        useContext,
+        Fragment,
+      } = React;
+
+      /* ========== CONTEXTS ========== */
+      const ThemeCtx = createContext();
+      function ThemeProvider({ children }) {
+        const [dark, setDark] = useState(() => {
+          try {
+            return localStorage.getItem("theme") === "dark";
+          } catch (e) {
+            return false;
+          }
+        });
+        useEffect(() => {
+          document.documentElement.setAttribute(
+            "data-theme",
+            dark ? "dark" : "light",
+          );
+          try {
+            localStorage.setItem("theme", dark ? "dark" : "light");
+          } catch (e) {}
+        }, [dark]);
+        return html`<${ThemeCtx.Provider}
+          value=${{ dark, toggle: () => setDark((d) => !d) }}
+          >${children}<//
+        >`;
+      }
+      const useTheme = () => useContext(ThemeCtx);
+
+      const FavCtx = createContext();
+      function FavProvider({ children }) {
+        const [favs, setFavs] = useState(() => {
+          try {
+            const s = localStorage.getItem("favorites");
+            return s ? JSON.parse(s) : [];
+          } catch (e) {
+            return [];
+          }
+        });
+        useEffect(() => {
+          try {
+            localStorage.setItem("favorites", JSON.stringify(favs));
+          } catch (e) {}
+        }, [favs]);
+        const toggle = (name) =>
+          setFavs((p) =>
+            p.includes(name) ? p.filter((n) => n !== name) : [...p, name],
+          );
+        const isFav = (name) => favs.includes(name);
+        return html`<${FavCtx.Provider} value=${{ favs, toggle, isFav }}
+          >${children}<//
+        >`;
+      }
+      const useFav = () => useContext(FavCtx);
+
+      /* ========== API HELPER ========== */
+      const api = async (path) => {
+        const res = await fetch(path);
+        return res.json();
+      };
+
+      /* ========== CHART COMPONENT (pure CSS bars) ========== */
+      function BarChart({ data, maxVal, category, rank }) {
+        if (!data || data.length === 0) return null;
+        const max =
+          maxVal ||
+          Math.max(
+            ...data.map((d) =>
+              Math.max(d.general || 0, d.obc || 0, d.cutoff || 0),
+            ),
+          );
+        const pct = (v) => Math.max(2, (v / max) * 100);
+        const rankPct = rank ? (rank / max) * 100 : null;
+        return html` <div style=${{ position: "relative" }}>
+          ${data.map(
+            (item, i) =>
+              html` <div className="chart-bar-row" key=${i}>
+                <div
+                  className="chart-bar-label"
+                  title=${item.fullName || item.name}
+                >
+                  ${item.name}
+                </div>
+                <div
+                  className="chart-bar-track"
+                  style=${{ position: "relative" }}
+                >
+                  ${item.general !== undefined &&
+                  html` <div
+                    className="chart-bar-fill gen"
+                    style=${{
+                      width: pct(item.general) + "%",
+                      position: "absolute",
+                      top: 0,
+                      height: "48%",
+                    }}
+                  >
+                    ${item.general.toLocaleString()}
+                  </div>`}
+                  ${item.obc !== undefined &&
+                  html` <div
+                    className="chart-bar-fill obc"
+                    style=${{
+                      width: pct(item.obc) + "%",
+                      position: "absolute",
+                      bottom: 0,
+                      height: "48%",
+                    }}
+                  >
+                    ${item.obc.toLocaleString()}
+                  </div>`}
+                  ${item.cutoff !== undefined &&
+                  html` <div
+                    className=${`chart-bar-fill ${rank && item.cutoff >= rank ? "eligible" : "maybe"}`}
+                    style=${{ width: pct(item.cutoff) + "%" }}
+                  >
+                    ${item.cutoff.toLocaleString()}
+                  </div>`}
+                  ${rankPct &&
+                  html` <${Fragment}>
+                    <div
+                      className="chart-ref-line"
+                      style=${{ left: Math.min(rankPct, 98) + "%" }}
+                    ></div>
+                    ${i === 0 &&
+                    html`<div
+                      className="chart-ref-label"
+                      style=${{ left: Math.min(rankPct, 90) + "%" }}
+                    >
+                      Your Rank: ${rank.toLocaleString()}
+                    </div>`}
+                  <//>`}
+                </div>
+              </div>`,
+          )}
+        </div>`;
+      }
+
+      /* ========== COLLEGE CARD ========== */
+      function CollegeCard({ college, category, rank, onClick }) {
+        const { toggle, isFav } = useFav();
+        const cutoffKey = category === "obc" ? "obc_cutoff" : "general_cutoff";
+        const fav = isFav(college.college);
+        return html` <div
+          className="college-card"
+          onClick=${onClick}
+          style=${{ cursor: onClick ? "pointer" : "default" }}
+        >
+          <div className="card-header">
+            <h3>${college.college}</h3>
+            <button
+              className="fav-btn"
+              onClick=${(e) => {
+                e.stopPropagation();
+                toggle(college.college);
+              }}
+              title=${fav ? "Remove" : "Add to favorites"}
+            >
+              ${fav ? "\u2B50" : "\u2606"}
+            </button>
+          </div>
+          <div className="card-meta">
+            <span className="badge badge-city">${college.city}</span>
+            <span className="badge badge-type">${college.type}</span>
+          </div>
+          <table className="branch-table">
+            <thead>
+              <tr>
+                <th>Branch</th>
+                <th>General</th>
+                <th>OBC</th>
+                ${rank ? html`<th>Status</th>` : null}
+              </tr>
+            </thead>
+            <tbody>
+              ${college.branches.map((b) => {
+                const eligible = rank ? rank <= b[cutoffKey] : null;
+                return html` <tr key=${b.name}>
+                  <td>${b.name}</td>
+                  <td className="cutoff-val cutoff-gen">
+                    ${b.general_cutoff.toLocaleString()}
+                  </td>
+                  <td className="cutoff-val cutoff-obc">
+                    ${b.obc_cutoff.toLocaleString()}
+                  </td>
+                  ${rank
+                    ? html`<td>
+                        <span
+                          className=${`eligible-tag ${eligible ? "eligible-yes" : "eligible-no"}`}
+                          >${eligible ? "\u2713 Eligible" : "\u2717 No"}</span
+                        >
+                      </td>`
+                    : null}
+                </tr>`;
+              })}
+            </tbody>
+          </table>
+        </div>`;
+      }
+
+      /* ========== FILTER PANEL ========== */
+      const CITIES = ["All", "Pune", "Mumbai", "Nagpur"];
+      const CATS = ["General", "OBC"];
+      const SORTS = [
+        { value: "name", label: "Name (A-Z)" },
+        { value: "best", label: "Best College" },
+        { value: "lowest", label: "Lowest Cutoff" },
+      ];
+
+      function FilterPanel({
+        city,
+        setCity,
+        category,
+        setCategory,
+        search,
+        setSearch,
+        rank,
+        setRank,
+        sort,
+        setSort,
+      }) {
+        return html` <div className="filter-bar">
+          <div className="filter-group">
+            ${CITIES.map(
+              (c) =>
+                html`<button
+                  key=${c}
+                  className=${`filter-btn ${city === c ? "active" : ""}`}
+                  onClick=${() => setCity(c)}
+                >
+                  ${c}
+                </button>`,
+            )}
+          </div>
+          <div className="filter-group">
+            ${CATS.map(
+              (c) =>
+                html`<button
+                  key=${c}
+                  className=${`filter-btn ${category === c.toLowerCase() ? "active" : ""}`}
+                  onClick=${() => setCategory(c.toLowerCase())}
+                >
+                  ${c}
+                </button>`,
+            )}
+          </div>
+          <div className="search-box">
+            <span className="search-icon">🔍</span>
+            <input
+              type="text"
+              placeholder="Search colleges or branches…"
+              value=${search}
+              onChange=${(e) => setSearch(e.target.value)}
+            />
+          </div>
+          <div className="rank-input-group">
+            <label>Rank:</label>
+            <input
+              type="number"
+              placeholder="Enter rank"
+              value=${rank}
+              onChange=${(e) => setRank(e.target.value)}
+              min="1"
+            />
+          </div>
+          <select
+            className="sort-select"
+            value=${sort}
+            onChange=${(e) => setSort(e.target.value)}
+          >
+            ${SORTS.map(
+              (s) =>
+                html`<option key=${s.value} value=${s.value}>
+                  ${s.label}
+                </option>`,
+            )}
+          </select>
+        </div>`;
+      }
+
+      /* ========== HOME PAGE ========== */
+      function Home() {
+        const [colleges, setColleges] = useState([]);
+        const [city, setCity] = useState("All");
+        const [category, setCategory] = useState("general");
+        const [search, setSearch] = useState("");
+        const [rank, setRank] = useState("");
+        const [sort, setSort] = useState("name");
+        const [selectedCollege, setSelectedCollege] = useState(null);
+        const [loading, setLoading] = useState(true);
+
+        useEffect(() => {
+          setLoading(true);
+          const params = city !== "All" ? "?city=" + city : "";
+          api("/api/colleges" + params).then((data) => {
+            setColleges(data);
+            setLoading(false);
+          });
+        }, [city]);
+
+        const cutoffKey = category === "obc" ? "obc_cutoff" : "general_cutoff";
+        const rankNum = rank ? parseInt(rank, 10) : null;
+
+        const filtered = useMemo(() => {
+          let list = [...colleges];
+          if (search) {
+            const q = search.toLowerCase();
+            list = list.filter(
+              (c) =>
+                c.college.toLowerCase().includes(q) ||
+                c.city.toLowerCase().includes(q) ||
+                c.branches.some((b) => b.name.toLowerCase().includes(q)),
+            );
+          }
+          // Filter out colleges with no branches
+          list = list.filter(
+            (c) =>
+              c.branches && Array.isArray(c.branches) && c.branches.length > 0,
+          );
+          if (rankNum && !isNaN(rankNum)) {
+            list = list
+              .map((c) => ({
+                ...c,
+                branches: c.branches.filter((b) => b[cutoffKey] >= rankNum),
+              }))
+              .filter((c) => c.branches.length > 0);
+          }
+          if (sort === "name")
+            list.sort((a, b) => a.college.localeCompare(b.college));
+          else
+            list.sort(
+              (a, b) =>
+                Math.min(...a.branches.map((br) => br[cutoffKey])) -
+                Math.min(...b.branches.map((br) => br[cutoffKey])),
+            );
+          return list;
+        }, [colleges, search, rankNum, cutoffKey, sort]);
+
+        const totalBranches = filtered.reduce(
+          (s, c) => s + (c.branches ? c.branches.length : 0),
+          0,
+        );
+        const chartData =
+          selectedCollege && selectedCollege.branches
+            ? selectedCollege.branches.map((b) => ({
+                name:
+                  b.name.length > 25 ? b.name.slice(0, 25) + "\u2026" : b.name,
+                fullName: b.name,
+                general: b.general_cutoff,
+                obc: b.obc_cutoff,
+              }))
+            : null;
+
+        return html` <${Fragment}>
+          <h1 className="section-title">
+            🎓 Sayali's Cutoff Prediction — JEE Mains 2025
+            <span className="section-subtitle"
+              >Pune · Mumbai · Nagpur · Made for Sayali ❤️</span
+            >
+          </h1>
+          <div className="stats-row">
+            <div className="stat-card">
+              <div className="stat-num">${filtered.length}</div>
+              <div className="stat-label">Sayali's Colleges</div>
+            </div>
+            <div className="stat-card">
+              <div className="stat-num">${totalBranches}</div>
+              <div className="stat-label">Sayali's Branches</div>
+            </div>
+            <div className="stat-card">
+              <div className="stat-num">3</div>
+              <div className="stat-label">Sayali's Cities</div>
+            </div>
+            ${rankNum
+              ? html`<div className="stat-card">
+                  <div className="stat-num">${rankNum.toLocaleString()}</div>
+                  <div className="stat-label">Your Rank</div>
+                </div>`
+              : null}
+          </div>
+          <${FilterPanel}
+            city=${city}
+            setCity=${setCity}
+            category=${category}
+            setCategory=${setCategory}
+            search=${search}
+            setSearch=${setSearch}
+            rank=${rank}
+            setRank=${setRank}
+            sort=${sort}
+            setSort=${setSort}
+          />
+          ${loading
+            ? html`
+                <div className="empty-state">
+                  <div className="emoji loading-shimmer">⏳</div>
+                  <p>Loading Sayali's colleges…</p>
+                </div>
+              `
+            : filtered.length === 0
+              ? html`
+                  <div className="empty-state">
+                    <div className="emoji">🔍</div>
+                    <p>No colleges found for Sayali matching this criteria.</p>
+                  </div>
+                `
+              : html` <${Fragment}>
+                  <div className="college-grid">
+                    ${filtered.map(
+                      (college) =>
+                        html` <${CollegeCard}
+                          key=${college.college}
+                          college=${college}
+                          category=${category}
+                          rank=${rankNum}
+                          onClick=${() =>
+                            setSelectedCollege(
+                              selectedCollege &&
+                                selectedCollege.college === college.college
+                                ? null
+                                : college,
+                            )}
+                        />`,
+                    )}
+                  </div>
+                  ${selectedCollege &&
+                  chartData &&
+                  html` <div style=${{ marginTop: 24 }}>
+                    <div className="chart-container">
+                      <h3 className="chart-title">
+                        📊 Sayali's Branch-wise Cutoffs —
+                        ${selectedCollege.college}
+                      </h3>
+                      <div className="chart-legend">
+                        <div className="chart-legend-item">
+                          <div
+                            className="chart-legend-dot"
+                            style=${{ background: "var(--accent)" }}
+                          ></div>
+                          General
+                        </div>
+                        <div className="chart-legend-item">
+                          <div
+                            className="chart-legend-dot"
+                            style=${{ background: "var(--green)" }}
+                          ></div>
+                          OBC
+                        </div>
+                      </div>
+                      <${BarChart} data=${chartData} />
+                    </div>
+                  </div>`}
+                <//>`}
+        <//>`;
+      }
+
+      /* ========== RANK PREDICTOR PAGE ========== */
+      function RankPredictor() {
+        const [rank, setRank] = useState("");
+        const [category, setCategory] = useState("general");
+        const [city, setCity] = useState("All");
+        const [results, setResults] = useState(null);
+        const [loading, setLoading] = useState(false);
+
+        const handlePredict = (e) => {
+          e.preventDefault();
+          const r = parseInt(rank, 10);
+          if (!r || isNaN(r) || r < 1) return;
+          setLoading(true);
+          const params = new URLSearchParams({ rank: r, category });
+          if (city !== "All") params.set("city", city);
+          api("/api/filter?" + params).then((data) => {
+            setResults(data);
+            setLoading(false);
+          });
+        };
+
+        const cutoffKey = category === "obc" ? "obc_cutoff" : "general_cutoff";
+        const totalBranches = results
+          ? results.results.reduce(
+              (s, c) => s + (c.branches ? c.branches.length : 0),
+              0,
+            )
+          : 0;
+        const chartData = results
+          ? results.results
+              .filter((c) => c.branches && c.branches.length > 0)
+              .slice(0, 15)
+              .map((c) => {
+                const best = c.branches.reduce(
+                  (b, br) => (br[cutoffKey] < b[cutoffKey] ? br : b),
+                  c.branches[0],
+                );
+                return {
+                  name:
+                    c.college.length > 30
+                      ? c.college.slice(0, 30) + "\u2026"
+                      : c.college,
+                  fullName: c.college,
+                  cutoff: best[cutoffKey],
+                  branch: best.name,
+                };
+              })
+          : null;
+
+        return html` <${Fragment}>
+          <h1 className="section-title">🎯 Sayali's Rank Predictor</h1>
+          <p
+            style=${{
+              color: "var(--text-secondary)",
+              marginBottom: 20,
+              fontSize: ".9rem",
+            }}
+          >
+            Hey Sayali! Enter your JEE Mains rank to see all the colleges and
+            branches you're eligible for.
+          </p>
+          <form className="predictor-form" onSubmit=${handlePredict}>
+            <div className="form-group">
+              <label>Sayali's JEE Mains Rank</label>
+              <input
+                type="number"
+                placeholder="e.g. 25000"
+                value=${rank}
+                onChange=${(e) => setRank(e.target.value)}
+                min="1"
+                required
+              />
+            </div>
+            <div className="form-group">
+              <label>Category</label>
+              <select
+                value=${category}
+                onChange=${(e) => setCategory(e.target.value)}
+              >
+                <option value="general">General (CRL)</option>
+                <option value="obc">OBC-NCL</option>
+              </select>
+            </div>
+            <div className="form-group">
+              <label>City</label>
+              <select value=${city} onChange=${(e) => setCity(e.target.value)}>
+                ${CITIES.map(
+                  (c) => html`<option key=${c} value=${c}>${c}</option>`,
+                )}
+              </select>
+            </div>
+            <button type="submit" className="btn-predict" disabled=${loading}>
+              ${loading
+                ? "Searching for Sayali\u2026"
+                : "Find Sayali's Colleges"}
+            </button>
+          </form>
+          ${results &&
+          html` <${Fragment}>
+            <div className="results-summary fade-in">
+              <div className="big-num">${results.totalColleges}</div>
+              <p style=${{ color: "var(--text-secondary)" }}>
+                Sayali is eligible for
+                <strong>${results.totalColleges}</strong> colleges with
+                <strong>${totalBranches}</strong> branches at rank
+                <strong>${parseInt(rank).toLocaleString()}</strong>
+                (${category === "obc" ? "OBC-NCL" : "General"})
+              </p>
+            </div>
+            ${chartData &&
+            chartData.length > 0 &&
+            html` <div className="chart-container">
+              <h3 className="chart-title">
+                📊 Sayali's Top Eligible Colleges — Best Branch Cutoff
+              </h3>
+              <div className="chart-legend">
+                <div className="chart-legend-item">
+                  <div
+                    className="chart-legend-dot"
+                    style=${{ background: "var(--green)" }}
+                  ></div>
+                  Eligible (cutoff ≥ your rank)
+                </div>
+              </div>
+              <${BarChart} data=${chartData} rank=${parseInt(rank)} />
+            </div>`}
+            ${results.results.length === 0
+              ? html`
+                  <div className="empty-state">
+                    <div className="emoji">😔</div>
+                    <p>
+                      No colleges found for Sayali at this rank. Try a different
+                      rank or category!
+                    </p>
+                  </div>
+                `
+              : html` <div className="college-grid">
+                  ${results.results.map(
+                    (c) =>
+                      html`<${CollegeCard}
+                        key=${c.college}
+                        college=${c}
+                        category=${category}
+                        rank=${parseInt(rank)}
+                      />`,
+                  )}
+                </div>`}
+          <//>`}
+          ${!results &&
+          !loading &&
+          html` <div className="empty-state">
+            <div className="emoji">🎓</div>
+            <p>Sayali, enter your rank above to discover your dream colleges</p>
+          </div>`}
+        <//>`;
+      }
+
+      /* ========== COMPARE PAGE ========== */
+      function Compare() {
+        const [colleges, setColleges] = useState([]);
+        const [branches, setBranches] = useState([]);
+        const [selected, setSelected] = useState(["", ""]);
+        const [branch, setBranch] = useState("");
+        const [category, setCategory] = useState("general");
+        const [branchCompareData, setBranchCompareData] = useState(null);
+
+        useEffect(() => {
+          Promise.all([api("/api/colleges"), api("/api/branches")]).then(
+            ([c, b]) => {
+              setColleges(c);
+              setBranches(b);
+            },
+          );
+        }, []);
+
+        useEffect(() => {
+          if (!branch) {
+            setBranchCompareData(null);
+            return;
+          }
+          api(
+            "/api/compare-branch?branch=" +
+              encodeURIComponent(branch) +
+              "&category=" +
+              category,
+          ).then((data) => setBranchCompareData(data));
+        }, [branch, category]);
+
+        const selectedColleges = selected
+          .filter(Boolean)
+          .map((name) => colleges.find((c) => c.college === name))
+          .filter(Boolean);
+        const handleSelect = (idx, val) => {
+          const n = [...selected];
+          n[idx] = val;
+          setSelected(n);
+        };
+        const addSlot = () => {
+          if (selected.length < 4) setSelected([...selected, ""]);
+        };
+        const removeSlot = (idx) => {
+          if (selected.length > 2)
+            setSelected(selected.filter((_, i) => i !== idx));
+        };
+
+        const allBranches = useMemo(() => {
+          const s = new Set();
+          selectedColleges.forEach(
+            (c) => c.branches && c.branches.forEach((b) => s.add(b.name)),
+          );
+          return [...s].sort();
+        }, [selectedColleges]);
+
+        const branchChartData = branchCompareData
+          ? branchCompareData.map((item) => ({
+              name:
+                item.college.length > 30
+                  ? item.college.slice(0, 30) + "\u2026"
+                  : item.college,
+              fullName: item.college,
+              cutoff: item.cutoff,
+            }))
+          : null;
+
+        return html` <${Fragment}>
+          <h1 className="section-title">📊 Sayali's College Comparison</h1>
+          <p
+            style=${{
+              color: "var(--text-secondary)",
+              marginBottom: 20,
+              fontSize: ".9rem",
+            }}
+          >
+            Hey Sayali! Pick colleges to compare side-by-side. Choose a branch
+            to see cutoffs across colleges.
+          </p>
+          <div className="compare-selector">
+            ${selected.map(
+              (val, idx) =>
+                html` <div
+                  key=${idx}
+                  style=${{ display: "flex", gap: 6, alignItems: "center" }}
+                >
+                  <select
+                    value=${val}
+                    onChange=${(e) => handleSelect(idx, e.target.value)}
+                  >
+                    <option value="">Select College ${idx + 1}</option>
+                    ${colleges.map(
+                      (c) =>
+                        html`<option key=${c.college} value=${c.college}>
+                          ${c.college}
+                        </option>`,
+                    )}
+                  </select>
+                  ${selected.length > 2 &&
+                  html`<button
+                    className="filter-btn"
+                    onClick=${() => removeSlot(idx)}
+                    style=${{ padding: "6px 10px" }}
+                  >
+                    ✕
+                  </button>`}
+                </div>`,
+            )}
+            ${selected.length < 4 &&
+            html`<button className="filter-btn" onClick=${addSlot}>
+              + Add College
+            </button>`}
+          </div>
+          ${selectedColleges.length >= 2 &&
+          html` <div className="chart-container" style=${{ overflowX: "auto" }}>
+            <h3 className="chart-title">Sayali's Side-by-Side Comparison</h3>
+            <table className="branch-table">
+              <thead>
+                <tr>
+                  <th>Branch</th>
+                  ${selectedColleges.map(
+                    (c) =>
+                      html`<th
+                        key=${c.college}
+                        colspan=${2}
+                        style=${{ textAlign: "center" }}
+                      >
+                        ${c.college.length > 25
+                          ? c.college.slice(0, 25) + "\u2026"
+                          : c.college}
+                      </th>`,
+                  )}
+                </tr>
+                <tr>
+                  <th></th>
+                  ${selectedColleges.map(
+                    (c) =>
+                      html` <${Fragment} key=${c.college + "-sub"}>
+                        <th
+                          style=${{ color: "var(--accent)", fontSize: ".7rem" }}
+                        >
+                          GEN
+                        </th>
+                        <th
+                          style=${{ color: "var(--green)", fontSize: ".7rem" }}
+                        >
+                          OBC
+                        </th>
+                      <//>`,
+                  )}
+                </tr>
+              </thead>
+              <tbody>
+                ${allBranches.map(
+                  (brName) =>
+                    html` <tr key=${brName}>
+                      <td>${brName}</td>
+                      ${selectedColleges.map((c) => {
+                        const br = c.branches
+                          ? c.branches.find((b) => b.name === brName)
+                          : null;
+                        return html` <${Fragment} key=${c.college + brName}>
+                          <td className="cutoff-val cutoff-gen">
+                            ${br
+                              ? br.general_cutoff.toLocaleString()
+                              : "\u2014"}
+                          </td>
+                          <td className="cutoff-val cutoff-obc">
+                            ${br ? br.obc_cutoff.toLocaleString() : "\u2014"}
+                          </td>
+                        <//>`;
+                      })}
+                    </tr>`,
+                )}
+              </tbody>
+            </table>
+          </div>`}
+          <div className="compare-selector" style=${{ marginTop: 8 }}>
+            <div style=${{ display: "flex", flexDirection: "column", gap: 6 }}>
+              <label
+                style=${{
+                  fontSize: ".85rem",
+                  fontWeight: 600,
+                  color: "var(--text-secondary)",
+                }}
+                >Branch for Chart</label
+              >
+              <select
+                value=${branch}
+                onChange=${(e) => setBranch(e.target.value)}
+                style=${{
+                  padding: "10px 16px",
+                  borderRadius: "var(--radius-sm)",
+                  border: "1px solid var(--border)",
+                  background: "var(--bg-secondary)",
+                  color: "var(--text-primary)",
+                  fontSize: ".9rem",
+                  minWidth: 280,
+                  fontFamily: "inherit",
+                }}
+              >
+                <option value="">Select Branch</option>
+                ${branches.map(
+                  (b) => html`<option key=${b} value=${b}>${b}</option>`,
+                )}
+              </select>
+            </div>
+            <div className="filter-group" style=${{ alignSelf: "flex-end" }}>
+              ${["general", "obc"].map(
+                (c) =>
+                  html` <button
+                    key=${c}
+                    className=${`filter-btn ${category === c ? "active" : ""}`}
+                    onClick=${() => setCategory(c)}
+                  >
+                    ${c === "obc" ? "OBC" : "General"}
+                  </button>`,
+              )}
+            </div>
+          </div>
+          ${branchChartData &&
+          branchChartData.length > 0 &&
+          html` <div className="chart-container">
+            <h3 className="chart-title">
+              ${branch} — Across Colleges
+              (${category === "obc" ? "OBC" : "General"})
+            </h3>
+            <${BarChart} data=${branchChartData} />
+          </div>`}
+          ${selectedColleges.length < 2 &&
+          !branch &&
+          html` <div className="empty-state">
+            <div className="emoji">⚖️</div>
+            <p>
+              Sayali, select at least 2 colleges or a branch to start comparing
+            </p>
+          </div>`}
+        <//>`;
+      }
+
+      /* ========== NAVBAR ========== */
+      function Navbar({ page, setPage }) {
+        const { dark, toggle } = useTheme();
+        const [open, setOpen] = useState(false);
+        const nav = (p) => {
+          setPage(p);
+          setOpen(false);
+        };
+        return html` <nav className="navbar">
+          <div className="navbar-inner">
+            <div className="navbar-brand" onClick=${() => nav("home")}>
+              🎓 Sayali's<span>Cutoff Prediction</span>
+            </div>
+            <button className="nav-toggle" onClick=${() => setOpen(!open)}>
+              ${open ? "\u2715" : "\u2630"}
+            </button>
+            <div className=${`navbar-links ${open ? "open" : ""}`}>
+              <button
+                className=${page === "home" ? "active" : ""}
+                onClick=${() => nav("home")}
+              >
+                Sayali's Colleges
+              </button>
+              <button
+                className=${page === "predict" ? "active" : ""}
+                onClick=${() => nav("predict")}
+              >
+                Sayali's Predictor
+              </button>
+              <button
+                className=${page === "compare" ? "active" : ""}
+                onClick=${() => nav("compare")}
+              >
+                Sayali's Compare
+              </button>
+            </div>
+            <div className="navbar-actions">
+              <button
+                className=${`theme-toggle ${dark ? "dark" : ""}`}
+                onClick=${toggle}
+                aria-label="Toggle dark mode"
+              >
+                <div className="knob"></div>
+              </button>
+            </div>
+          </div>
+        </nav>`;
+      }
+
+      /* ========== APP ========== */
+      function App() {
+        const [page, setPage] = useState("home");
+        return html` <${ThemeProvider}>
+          <${FavProvider}>
+            <div
+              style=${{
+                minHeight: "100vh",
+                display: "flex",
+                flexDirection: "column",
+              }}
+            >
+              <${Navbar} page=${page} setPage=${setPage} />
+              <div className="main-content">
+                ${page === "home" && html`<${Home} />`}
+                ${page === "predict" && html`<${RankPredictor} />`}
+                ${page === "compare" && html`<${Compare} />`}
+              </div>
+            </div>
+          <//>
+        <//>`;
+      }
+
+      ReactDOM.createRoot(document.getElementById("root")).render(
+        html`<${App} />`,
+      );
+    </script>
+  </body>
+</html>

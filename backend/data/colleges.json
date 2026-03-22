@@ -1,0 +1,1576 @@
+[
+  {
+    "college": "Visvesvaraya National Institute of Technology (VNIT), Nagpur",
+    "city": "Nagpur",
+    "type": "NIT",
+    "admission": "JoSAA (JEE Main)",
+    "branches": [
+      {
+        "name": "Computer Science and Engineering",
+        "general_cutoff": 9547,
+        "obc_cutoff": 4218
+      },
+      {
+        "name": "Electronics and Communication Engineering",
+        "general_cutoff": 15234,
+        "obc_cutoff": 6512
+      },
+      {
+        "name": "Electrical Engineering",
+        "general_cutoff": 20187,
+        "obc_cutoff": 8634
+      },
+      {
+        "name": "Mechanical Engineering",
+        "general_cutoff": 33421,
+        "obc_cutoff": 14032
+      },
+      {
+        "name": "Civil Engineering",
+        "general_cutoff": 42156,
+        "obc_cutoff": 18245
+      },
+      {
+        "name": "Chemical Engineering",
+        "general_cutoff": 45320,
+        "obc_cutoff": 20134
+      },
+      {
+        "name": "Mining Engineering",
+        "general_cutoff": 55312,
+        "obc_cutoff": 25018
+      },
+      {
+        "name": "Metallurgical and Materials Engineering",
+        "general_cutoff": 52478,
+        "obc_cutoff": 23156
+      }
+    ]
+  },
+  {
+    "college": "Indian Institute of Information Technology (IIIT), Nagpur",
+    "city": "Nagpur",
+    "type": "IIIT",
+    "admission": "JoSAA (JEE Main)",
+    "branches": [
+      {
+        "name": "Computer Science and Engineering",
+        "general_cutoff": 14235,
+        "obc_cutoff": 6120
+      },
+      {
+        "name": "Electronics and Communication Engineering",
+        "general_cutoff": 22456,
+        "obc_cutoff": 10234
+      },
+      {
+        "name": "Computer Science and Engineering (AI & ML)",
+        "general_cutoff": 16789,
+        "obc_cutoff": 7234
+      }
+    ]
+  },
+  {
+    "college": "Ramdeobaba College of Engineering and Management (RCOEM), Nagpur",
+    "city": "Nagpur",
+    "type": "Private",
+    "admission": "JEE Main / MHT CET",
+    "branches": [
+      {
+        "name": "Computer Science and Engineering",
+        "general_cutoff": 45000,
+        "obc_cutoff": 22000
+      },
+      {
+        "name": "Information Technology",
+        "general_cutoff": 52000,
+        "obc_cutoff": 26000
+      },
+      {
+        "name": "Electronics and Communication Engineering",
+        "general_cutoff": 68000,
+        "obc_cutoff": 35000
+      },
+      {
+        "name": "Electrical Engineering",
+        "general_cutoff": 82000,
+        "obc_cutoff": 42000
+      },
+      {
+        "name": "Mechanical Engineering",
+        "general_cutoff": 90000,
+        "obc_cutoff": 48000
+      },
+      {
+        "name": "Civil Engineering",
+        "general_cutoff": 105000,
+        "obc_cutoff": 55000
+      },
+      {
+        "name": "Electronics and Telecommunication Engineering",
+        "general_cutoff": 72000,
+        "obc_cutoff": 38000
+      },
+      {
+        "name": "Artificial Intelligence and Data Science",
+        "general_cutoff": 48000,
+        "obc_cutoff": 24000
+      }
+    ]
+  },
+
+  {
+    "college": "G.H. Raisoni College of Engineering (GHRCE), Nagpur",
+    "city": "Nagpur",
+    "type": "Private",
+    "admission": "JEE Main / MHT CET",
+    "branches": [
+      {
+        "name": "Computer Science and Engineering",
+        "general_cutoff": 62000,
+        "obc_cutoff": 32000
+      },
+      {
+        "name": "Information Technology",
+        "general_cutoff": 70000,
+        "obc_cutoff": 36000
+      },
+      {
+        "name": "Electronics and Communication Engineering",
+        "general_cutoff": 88000,
+        "obc_cutoff": 46000
+      },
+      {
+        "name": "Electrical Engineering",
+        "general_cutoff": 98000,
+        "obc_cutoff": 52000
+      },
+      {
+        "name": "Mechanical Engineering",
+        "general_cutoff": 110000,
+        "obc_cutoff": 58000
+      },
+      {
+        "name": "Civil Engineering",
+        "general_cutoff": 125000,
+        "obc_cutoff": 68000
+      },
+      {
+        "name": "Artificial Intelligence and Machine Learning",
+        "general_cutoff": 65000,
+        "obc_cutoff": 34000
+      },
+      {
+        "name": "Computer Science and Engineering (Data Science)",
+        "general_cutoff": 68000,
+        "obc_cutoff": 35000
+      }
+    ]
+  },
+  {
+    "college": "Yeshwantrao Chavan College of Engineering (YCCE), Nagpur",
+    "city": "Nagpur",
+    "type": "Government-Aided",
+    "admission": "JEE Main / MHT CET",
+    "branches": [
+      {
+        "name": "Computer Science and Engineering",
+        "general_cutoff": 48000,
+        "obc_cutoff": 24000
+      },
+      {
+        "name": "Information Technology",
+        "general_cutoff": 55000,
+        "obc_cutoff": 28000
+      },
+      {
+        "name": "Electronics and Telecommunication Engineering",
+        "general_cutoff": 72000,
+        "obc_cutoff": 38000
+      },
+      {
+        "name": "Electrical Engineering",
+        "general_cutoff": 85000,
+        "obc_cutoff": 44000
+      },
+      {
+        "name": "Mechanical Engineering",
+        "general_cutoff": 95000,
+        "obc_cutoff": 50000
+      },
+      {
+        "name": "Civil Engineering",
+        "general_cutoff": 110000,
+        "obc_cutoff": 58000
+      }
+    ]
+  },
+  {
+    "college": "KDK College of Engineering, Nagpur",
+    "city": "Nagpur",
+    "type": "Private",
+    "admission": "JEE Main / MHT CET",
+    "branches": [
+      {
+        "name": "Computer Science and Engineering",
+        "general_cutoff": 85000,
+        "obc_cutoff": 44000
+      },
+      {
+        "name": "Information Technology",
+        "general_cutoff": 92000,
+        "obc_cutoff": 48000
+      },
+      {
+        "name": "Electronics and Telecommunication Engineering",
+        "general_cutoff": 110000,
+        "obc_cutoff": 58000
+      },
+      {
+        "name": "Electrical Engineering",
+        "general_cutoff": 120000,
+        "obc_cutoff": 65000
+      },
+      {
+        "name": "Mechanical Engineering",
+        "general_cutoff": 130000,
+        "obc_cutoff": 70000
+      },
+      {
+        "name": "Civil Engineering",
+        "general_cutoff": 145000,
+        "obc_cutoff": 80000
+      }
+    ]
+  },
+
+  {
+    "college": "Priyadarshini College of Engineering, Nagpur",
+    "city": "Nagpur",
+    "type": "Private",
+    "admission": "JEE Main / MHT CET",
+    "branches": [
+      {
+        "name": "Computer Science and Engineering",
+        "general_cutoff": 88000,
+        "obc_cutoff": 46000
+      },
+      {
+        "name": "Information Technology",
+        "general_cutoff": 95000,
+        "obc_cutoff": 50000
+      },
+      {
+        "name": "Electronics and Communication Engineering",
+        "general_cutoff": 115000,
+        "obc_cutoff": 60000
+      },
+      {
+        "name": "Electrical Engineering",
+        "general_cutoff": 125000,
+        "obc_cutoff": 68000
+      },
+      {
+        "name": "Mechanical Engineering",
+        "general_cutoff": 135000,
+        "obc_cutoff": 72000
+      },
+      {
+        "name": "Civil Engineering",
+        "general_cutoff": 150000,
+        "obc_cutoff": 82000
+      }
+    ]
+  },
+  {
+    "college": "Laxminarayan Institute of Technology (LIT), Nagpur",
+    "city": "Nagpur",
+    "type": "Government",
+    "admission": "JEE Main / MHT CET",
+    "branches": [
+      {
+        "name": "Chemical Engineering",
+        "general_cutoff": 72000,
+        "obc_cutoff": 38000
+      },
+      {
+        "name": "Chemical Technology",
+        "general_cutoff": 78000,
+        "obc_cutoff": 40000
+      },
+      {
+        "name": "Food Technology",
+        "general_cutoff": 85000,
+        "obc_cutoff": 44000
+      },
+      {
+        "name": "Surface Coating Technology",
+        "general_cutoff": 105000,
+        "obc_cutoff": 55000
+      },
+      {
+        "name": "Petroleum Engineering",
+        "general_cutoff": 95000,
+        "obc_cutoff": 50000
+      }
+    ]
+  },
+  {
+    "college": "St. Vincent Pallotti College of Engineering and Technology, Nagpur",
+    "city": "Nagpur",
+    "type": "Private",
+    "admission": "JEE Main / MHT CET",
+    "branches": [
+      {
+        "name": "Computer Science and Engineering",
+        "general_cutoff": 95000,
+        "obc_cutoff": 50000
+      },
+      {
+        "name": "Information Technology",
+        "general_cutoff": 102000,
+        "obc_cutoff": 54000
+      },
+      {
+        "name": "Electronics and Telecommunication Engineering",
+        "general_cutoff": 120000,
+        "obc_cutoff": 65000
+      },
+      {
+        "name": "Electrical Engineering",
+        "general_cutoff": 130000,
+        "obc_cutoff": 70000
+      },
+      {
+        "name": "Mechanical Engineering",
+        "general_cutoff": 140000,
+        "obc_cutoff": 75000
+      }
+    ]
+  },
+
+  {
+    "college": "Tulsiramji Gaikwad-Patil College of Engineering and Technology, Nagpur",
+    "city": "Nagpur",
+    "type": "Private",
+    "admission": "JEE Main / MHT CET",
+    "branches": [
+      {
+        "name": "Computer Science and Engineering",
+        "general_cutoff": 98000,
+        "obc_cutoff": 52000
+      },
+      {
+        "name": "Information Technology",
+        "general_cutoff": 108000,
+        "obc_cutoff": 56000
+      },
+      {
+        "name": "Electronics and Communication Engineering",
+        "general_cutoff": 125000,
+        "obc_cutoff": 66000
+      },
+      {
+        "name": "Mechanical Engineering",
+        "general_cutoff": 142000,
+        "obc_cutoff": 76000
+      },
+      {
+        "name": "Civil Engineering",
+        "general_cutoff": 155000,
+        "obc_cutoff": 84000
+      }
+    ]
+  },
+  {
+    "college": "Nagpur Institute of Technology (NIT), Nagpur",
+    "city": "Nagpur",
+    "type": "Private",
+    "admission": "JEE Main / MHT CET",
+    "branches": [
+      {
+        "name": "Computer Science and Engineering",
+        "general_cutoff": 105000,
+        "obc_cutoff": 55000
+      },
+      {
+        "name": "Electronics and Communication Engineering",
+        "general_cutoff": 130000,
+        "obc_cutoff": 70000
+      },
+      {
+        "name": "Mechanical Engineering",
+        "general_cutoff": 148000,
+        "obc_cutoff": 80000
+      },
+      {
+        "name": "Civil Engineering",
+        "general_cutoff": 160000,
+        "obc_cutoff": 88000
+      }
+    ]
+  },
+  {
+    "college": "Wainganga College of Engineering and Management, Nagpur",
+    "city": "Nagpur",
+    "type": "Private",
+    "admission": "JEE Main / MHT CET",
+    "branches": [
+      {
+        "name": "Computer Science and Engineering",
+        "general_cutoff": 112000,
+        "obc_cutoff": 58000
+      },
+      {
+        "name": "Electronics and Telecommunication Engineering",
+        "general_cutoff": 135000,
+        "obc_cutoff": 72000
+      },
+      {
+        "name": "Mechanical Engineering",
+        "general_cutoff": 150000,
+        "obc_cutoff": 82000
+      },
+      {
+        "name": "Civil Engineering",
+        "general_cutoff": 165000,
+        "obc_cutoff": 90000
+      }
+    ]
+  },
+  {
+    "college": "Institute of Chemical Technology (ICT), Mumbai",
+    "city": "Mumbai",
+    "type": "Government Autonomous / Deemed University",
+    "admission": "JEE Main",
+    "branches": [
+      {
+        "name": "Chemical Engineering",
+        "general_cutoff": 18234,
+        "obc_cutoff": 8120
+      },
+      {
+        "name": "Biochemical Engineering",
+        "general_cutoff": 28456,
+        "obc_cutoff": 13200
+      },
+      {
+        "name": "Food Engineering and Technology",
+        "general_cutoff": 32178,
+        "obc_cutoff": 15400
+      },
+      {
+        "name": "Pharmaceutical Engineering and Technology",
+        "general_cutoff": 25890,
+        "obc_cutoff": 12100
+      }
+    ]
+  },
+
+  {
+    "college": "Veermata Jijabai Technological Institute (VJTI), Mumbai",
+    "city": "Mumbai",
+    "type": "Government Autonomous",
+    "admission": "JEE Main / MHT CET",
+    "branches": [
+      {
+        "name": "Computer Engineering",
+        "general_cutoff": 12450,
+        "obc_cutoff": 5600
+      },
+      {
+        "name": "Information Technology",
+        "general_cutoff": 15890,
+        "obc_cutoff": 7200
+      },
+      {
+        "name": "Electronics Engineering",
+        "general_cutoff": 18920,
+        "obc_cutoff": 8800
+      },
+      {
+        "name": "Electronics and Telecommunication Engineering",
+        "general_cutoff": 20450,
+        "obc_cutoff": 9600
+      },
+      {
+        "name": "Electrical Engineering",
+        "general_cutoff": 25670,
+        "obc_cutoff": 12100
+      },
+      {
+        "name": "Mechanical Engineering",
+        "general_cutoff": 32450,
+        "obc_cutoff": 15200
+      },
+      {
+        "name": "Civil Engineering",
+        "general_cutoff": 38900,
+        "obc_cutoff": 18880
+      },
+      {
+        "name": "Production Engineering",
+        "general_cutoff": 42560,
+        "obc_cutoff": 20400
+      },
+      {
+        "name": "Textile Technology",
+        "general_cutoff": 52340,
+        "obc_cutoff": 26200
+      }
+    ]
+  },
+  {
+    "college": "Sardar Patel Institute of Technology (SPIT), Mumbai",
+    "city": "Mumbai",
+    "type": "Private (Government-Aided)",
+    "admission": "JEE Main / MHT CET",
+    "branches": [
+      {
+        "name": "Computer Engineering",
+        "general_cutoff": 18500,
+        "obc_cutoff": 8800
+      },
+      {
+        "name": "Information Technology",
+        "general_cutoff": 22400,
+        "obc_cutoff": 10600
+      },
+      {
+        "name": "Electronics and Telecommunication Engineering",
+        "general_cutoff": 32500,
+        "obc_cutoff": 15800
+      },
+      {
+        "name": "Electronics Engineering",
+        "general_cutoff": 35200,
+        "obc_cutoff": 17200
+      }
+    ]
+  },
+  {
+    "college": "Dwarkadas J. Sanghvi College of Engineering (DJSCE), Mumbai",
+    "city": "Mumbai",
+    "type": "Private",
+    "admission": "JEE Main / MHT CET"
+  },
+
+  {
+    "college": "K.J. Somaiya College of Engineering (KJSCE), Mumbai",
+    "city": "Mumbai",
+    "type": "Private",
+    "admission": "JEE Main / MHT CET",
+    "branches": [
+      {
+        "name": "Computer Engineering",
+        "general_cutoff": 22000,
+        "obc_cutoff": 10500
+      },
+      {
+        "name": "Information Technology",
+        "general_cutoff": 28000,
+        "obc_cutoff": 13500
+      },
+      {
+        "name": "Electronics and Telecommunication Engineering",
+        "general_cutoff": 42000,
+        "obc_cutoff": 20800
+      },
+      {
+        "name": "Electronics Engineering",
+        "general_cutoff": 45000,
+        "obc_cutoff": 22500
+      },
+      {
+        "name": "Mechanical Engineering",
+        "general_cutoff": 62000,
+        "obc_cutoff": 31500
+      },
+      {
+        "name": "Computer Engineering (AI & ML)",
+        "general_cutoff": 25000,
+        "obc_cutoff": 12000
+      }
+    ]
+  },
+  {
+    "college": "Thadomal Shahani Engineering College (TSEC), Mumbai",
+    "city": "Mumbai",
+    "type": "Private",
+    "admission": "JEE Main / MHT CET",
+    "branches": [
+      {
+        "name": "Computer Engineering",
+        "general_cutoff": 25000,
+        "obc_cutoff": 12000
+      },
+      {
+        "name": "Information Technology",
+        "general_cutoff": 30000,
+        "obc_cutoff": 14500
+      },
+      {
+        "name": "Electronics and Telecommunication Engineering",
+        "general_cutoff": 48000,
+        "obc_cutoff": 24000
+      },
+      {
+        "name": "Biomedical Engineering",
+        "general_cutoff": 75000,
+        "obc_cutoff": 38000
+      },
+      {
+        "name": "Artificial Intelligence and Data Science",
+        "general_cutoff": 28000,
+        "obc_cutoff": 13500
+      }
+    ]
+  },
+  {
+    "college": "Fr. Conceicao Rodrigues College of Engineering (CRCE), Mumbai",
+    "city": "Mumbai",
+    "type": "Private",
+    "admission": "JEE Main / MHT CET"
+  },
+
+  {
+    "college": "NMIMS Mukesh Patel School of Technology (MPSTME), Mumbai",
+    "city": "Mumbai",
+    "type": "Private (Deemed University)",
+    "admission": "JEE Main / NPAT",
+    "branches": [
+      {
+        "name": "Computer Science and Engineering",
+        "general_cutoff": 22000,
+        "obc_cutoff": 10500
+      },
+      { "name": "Data Science", "general_cutoff": 25000, "obc_cutoff": 12000 },
+      {
+        "name": "Artificial Intelligence",
+        "general_cutoff": 24000,
+        "obc_cutoff": 11500
+      },
+      {
+        "name": "Information Technology",
+        "general_cutoff": 28000,
+        "obc_cutoff": 13500
+      },
+      {
+        "name": "Electronics and Telecommunication Engineering",
+        "general_cutoff": 48000,
+        "obc_cutoff": 24000
+      },
+      {
+        "name": "Mechanical Engineering",
+        "general_cutoff": 65000,
+        "obc_cutoff": 33000
+      },
+      {
+        "name": "Civil Engineering",
+        "general_cutoff": 78000,
+        "obc_cutoff": 40000
+      },
+      {
+        "name": "Computer Engineering (IOT)",
+        "general_cutoff": 32000,
+        "obc_cutoff": 15500
+      }
+    ]
+  },
+  {
+    "college": "Vivekanand Education Society’s Institute of Technology (VESIT), Mumbai",
+    "city": "Mumbai",
+    "type": "Private",
+    "admission": "JEE Main / MHT CET",
+    "branches": [
+      {
+        "name": "Computer Engineering",
+        "general_cutoff": 24000,
+        "obc_cutoff": 11500
+      },
+      {
+        "name": "Information Technology",
+        "general_cutoff": 29000,
+        "obc_cutoff": 14000
+      },
+      {
+        "name": "Electronics and Telecommunication Engineering",
+        "general_cutoff": 45000,
+        "obc_cutoff": 22500
+      },
+      {
+        "name": "Electronics Engineering",
+        "general_cutoff": 48000,
+        "obc_cutoff": 24000
+      },
+      {
+        "name": "Artificial Intelligence and Data Science",
+        "general_cutoff": 27000,
+        "obc_cutoff": 13000
+      },
+      {
+        "name": "Master of Computer Applications (Integrated)",
+        "general_cutoff": 52000,
+        "obc_cutoff": 26500
+      }
+    ]
+  },
+  {
+    "college": "Shah and Anchor Kutchhi Engineering College (SAKEC), Mumbai",
+    "city": "Mumbai",
+    "type": "Private",
+    "admission": "JEE Main / MHT CET"
+  },
+
+  {
+    "college": "Rajiv Gandhi Institute of Technology (RGIT), Mumbai",
+    "city": "Mumbai",
+    "type": "Private",
+    "admission": "JEE Main / MHT CET",
+    "branches": [
+      {
+        "name": "Computer Engineering",
+        "general_cutoff": 35000,
+        "obc_cutoff": 17000
+      },
+      {
+        "name": "Information Technology",
+        "general_cutoff": 42000,
+        "obc_cutoff": 20500
+      },
+      {
+        "name": "Electronics and Telecommunication Engineering",
+        "general_cutoff": 60000,
+        "obc_cutoff": 30500
+      },
+      {
+        "name": "Electrical Engineering",
+        "general_cutoff": 75000,
+        "obc_cutoff": 38500
+      },
+      {
+        "name": "Mechanical Engineering",
+        "general_cutoff": 85000,
+        "obc_cutoff": 44000
+      }
+    ]
+  },
+  {
+    "college": "Vidyalankar Institute of Technology (VIT), Mumbai",
+    "city": "Mumbai",
+    "type": "Private",
+    "admission": "JEE Main / MHT CET",
+    "branches": [
+      {
+        "name": "Computer Engineering",
+        "general_cutoff": 34000,
+        "obc_cutoff": 16500
+      },
+      {
+        "name": "Information Technology",
+        "general_cutoff": 40000,
+        "obc_cutoff": 19500
+      },
+      {
+        "name": "Electronics and Telecommunication Engineering",
+        "general_cutoff": 58000,
+        "obc_cutoff": 29500
+      },
+      {
+        "name": "Artificial Intelligence and Data Science",
+        "general_cutoff": 38000,
+        "obc_cutoff": 18500
+      }
+    ]
+  },
+  {
+    "college": "Rizvi College of Engineering, Mumbai",
+    "city": "Mumbai",
+    "type": "Private",
+    "admission": "JEE Main / MHT CET",
+    "branches": [
+      {
+        "name": "Computer Engineering",
+        "general_cutoff": 55000,
+        "obc_cutoff": 28000
+      },
+      {
+        "name": "Information Technology",
+        "general_cutoff": 62000,
+        "obc_cutoff": 31500
+      },
+      {
+        "name": "Electronics and Telecommunication Engineering",
+        "general_cutoff": 78000,
+        "obc_cutoff": 40000
+      },
+      {
+        "name": "Electrical Engineering",
+        "general_cutoff": 95000,
+        "obc_cutoff": 50000
+      }
+    ]
+  },
+
+  {
+    "college": "Atharva College of Engineering, Mumbai",
+    "city": "Mumbai",
+    "type": "Private",
+    "admission": "JEE Main / MHT CET",
+    "branches": [
+      {
+        "name": "Computer Engineering",
+        "general_cutoff": 60000,
+        "obc_cutoff": 30500
+      },
+      {
+        "name": "Information Technology",
+        "general_cutoff": 68000,
+        "obc_cutoff": 35000
+      },
+      {
+        "name": "Electronics and Telecommunication Engineering",
+        "general_cutoff": 82000,
+        "obc_cutoff": 42000
+      },
+      {
+        "name": "Mechanical Engineering",
+        "general_cutoff": 100000,
+        "obc_cutoff": 52000
+      }
+    ]
+  },
+  {
+    "college": "Terna Engineering College, Mumbai",
+    "city": "Mumbai",
+    "type": "Private",
+    "admission": "JEE Main / MHT CET",
+    "branches": [
+      {
+        "name": "Computer Science and Engineering",
+        "general_cutoff": 58000,
+        "obc_cutoff": 29500
+      },
+      {
+        "name": "Information Technology",
+        "general_cutoff": 65000,
+        "obc_cutoff": 33000
+      },
+      {
+        "name": "Electronics and Telecommunication Engineering",
+        "general_cutoff": 80000,
+        "obc_cutoff": 41000
+      },
+      {
+        "name": "Mechanical Engineering",
+        "general_cutoff": 98000,
+        "obc_cutoff": 51000
+      },
+      {
+        "name": "Civil Engineering",
+        "general_cutoff": 115000,
+        "obc_cutoff": 60000
+      }
+    ]
+  },
+  {
+    "college": "COEP Technological University, Pune",
+    "city": "Pune",
+    "type": "Government Autonomous",
+    "admission": "JEE Main / MHT CET",
+    "branches": [
+      {
+        "name": "Computer Engineering",
+        "general_cutoff": 10890,
+        "obc_cutoff": 4800
+      },
+      {
+        "name": "Information Technology",
+        "general_cutoff": 14200,
+        "obc_cutoff": 6400
+      },
+      {
+        "name": "Electronics and Telecommunication Engineering",
+        "general_cutoff": 18500,
+        "obc_cutoff": 8500
+      },
+      {
+        "name": "Electrical Engineering",
+        "general_cutoff": 24500,
+        "obc_cutoff": 11500
+      },
+      {
+        "name": "Mechanical Engineering",
+        "general_cutoff": 30200,
+        "obc_cutoff": 14200
+      },
+      {
+        "name": "Civil Engineering",
+        "general_cutoff": 38500,
+        "obc_cutoff": 18500
+      },
+      {
+        "name": "Metallurgical Engineering",
+        "general_cutoff": 48000,
+        "obc_cutoff": 23500
+      },
+      {
+        "name": "Instrumentation and Control Engineering",
+        "general_cutoff": 35200,
+        "obc_cutoff": 16800
+      },
+      {
+        "name": "Manufacturing Engineering and Industrial Management",
+        "general_cutoff": 42000,
+        "obc_cutoff": 20500
+      }
+    ]
+  },
+
+  {
+    "college": "MIT World Peace University (MIT-WPU), Pune",
+    "city": "Pune",
+    "type": "Private",
+    "admission": "JEE Main / MHT CET / MIT-WPU CET",
+    "branches": [
+      {
+        "name": "Computer Science and Engineering",
+        "general_cutoff": 28000,
+        "obc_cutoff": 13500
+      },
+      {
+        "name": "Computer Science and Engineering (AI & ML)",
+        "general_cutoff": 30000,
+        "obc_cutoff": 14500
+      },
+      {
+        "name": "Information Technology",
+        "general_cutoff": 35000,
+        "obc_cutoff": 17000
+      },
+      {
+        "name": "Electronics and Communication Engineering",
+        "general_cutoff": 52000,
+        "obc_cutoff": 26500
+      },
+      {
+        "name": "Electrical Engineering",
+        "general_cutoff": 68000,
+        "obc_cutoff": 35000
+      },
+      {
+        "name": "Mechanical Engineering",
+        "general_cutoff": 75000,
+        "obc_cutoff": 38500
+      },
+      {
+        "name": "Civil Engineering",
+        "general_cutoff": 88000,
+        "obc_cutoff": 45500
+      },
+      { "name": "Data Science", "general_cutoff": 32000, "obc_cutoff": 15500 },
+      {
+        "name": "Robotics and Automation",
+        "general_cutoff": 55000,
+        "obc_cutoff": 28000
+      },
+      {
+        "name": "Computer Science and Engineering (Cyber Security)",
+        "general_cutoff": 34000,
+        "obc_cutoff": 16500
+      }
+    ]
+  },
+  {
+    "college": "Symbiosis Institute of Technology (SIT), Pune",
+    "city": "Pune",
+    "type": "Private (Deemed University)",
+    "admission": "JEE Main / SET",
+    "branches": [
+      {
+        "name": "Computer Science and Engineering",
+        "general_cutoff": 26000,
+        "obc_cutoff": 12500
+      },
+      {
+        "name": "Information Technology",
+        "general_cutoff": 32000,
+        "obc_cutoff": 15500
+      },
+      {
+        "name": "Electronics and Telecommunication Engineering",
+        "general_cutoff": 48000,
+        "obc_cutoff": 24000
+      },
+      {
+        "name": "Mechanical Engineering",
+        "general_cutoff": 68000,
+        "obc_cutoff": 35000
+      },
+      {
+        "name": "Civil Engineering",
+        "general_cutoff": 82000,
+        "obc_cutoff": 42000
+      },
+      {
+        "name": "Artificial Intelligence and Machine Learning",
+        "general_cutoff": 28000,
+        "obc_cutoff": 13500
+      },
+      {
+        "name": "Robotics and Automation",
+        "general_cutoff": 52000,
+        "obc_cutoff": 26500
+      },
+      {
+        "name": "Computer Science and Engineering (Data Science)",
+        "general_cutoff": 30000,
+        "obc_cutoff": 14500
+      }
+    ]
+  },
+  {
+    "college": "Vishwakarma Institute of Technology (VIT), Pune",
+    "city": "Pune",
+    "type": "Private",
+    "admission": "JEE Main / MHT CET",
+    "branches": [
+      {
+        "name": "Computer Engineering",
+        "general_cutoff": 22000,
+        "obc_cutoff": 10500
+      },
+      {
+        "name": "Information Technology",
+        "general_cutoff": 28000,
+        "obc_cutoff": 13500
+      },
+      {
+        "name": "Electronics and Telecommunication Engineering",
+        "general_cutoff": 42000,
+        "obc_cutoff": 20800
+      },
+      {
+        "name": "Electrical Engineering",
+        "general_cutoff": 58000,
+        "obc_cutoff": 29500
+      }
+    ]
+  },
+
+  {
+    "college": "Pune Institute of Computer Technology (PICT), Pune",
+    "city": "Pune",
+    "type": "Private (Government-Aided)",
+    "admission": "JEE Main / MHT CET",
+    "branches": [
+      {
+        "name": "Computer Engineering",
+        "general_cutoff": 15500,
+        "obc_cutoff": 7200
+      },
+      {
+        "name": "Information Technology",
+        "general_cutoff": 19500,
+        "obc_cutoff": 9200
+      },
+      {
+        "name": "Electronics and Telecommunication Engineering",
+        "general_cutoff": 35000,
+        "obc_cutoff": 17000
+      }
+    ]
+  },
+  {
+    "college": "Bharati Vidyapeeth (Deemed University) College of Engineering, Pune",
+    "city": "Pune",
+    "type": "Private (Deemed University)",
+    "admission": "JEE Main / MHT CET",
+    "branches": [
+      {
+        "name": "Computer Science and Engineering",
+        "general_cutoff": 35000,
+        "obc_cutoff": 17000
+      },
+      {
+        "name": "Information Technology",
+        "general_cutoff": 42000,
+        "obc_cutoff": 20500
+      },
+      {
+        "name": "Electronics and Telecommunication Engineering",
+        "general_cutoff": 58000,
+        "obc_cutoff": 29500
+      },
+      {
+        "name": "Electrical Engineering",
+        "general_cutoff": 75000,
+        "obc_cutoff": 38500
+      },
+      {
+        "name": "Mechanical Engineering",
+        "general_cutoff": 85000,
+        "obc_cutoff": 44000
+      },
+      {
+        "name": "Civil Engineering",
+        "general_cutoff": 98000,
+        "obc_cutoff": 51000
+      },
+      {
+        "name": "Artificial Intelligence and Data Science",
+        "general_cutoff": 38000,
+        "obc_cutoff": 18500
+      }
+    ]
+  },
+  {
+    "college": "Army Institute of Technology (AIT), Pune",
+    "city": "Pune",
+    "type": "Government-Aided",
+    "admission": "JEE Main",
+    "branches": [
+      {
+        "name": "Computer Engineering",
+        "general_cutoff": 20000,
+        "obc_cutoff": 9500
+      },
+      {
+        "name": "Information Technology",
+        "general_cutoff": 26000,
+        "obc_cutoff": 12500
+      },
+      {
+        "name": "Electronics and Telecommunication Engineering",
+        "general_cutoff": 38000,
+        "obc_cutoff": 18500
+      },
+      {
+        "name": "Mechanical Engineering",
+        "general_cutoff": 55000,
+        "obc_cutoff": 28000
+      }
+    ]
+  },
+
+  {
+    "college": "Cummins College of Engineering for Women, Pune",
+    "city": "Pune",
+    "type": "Private (Women Only)",
+    "admission": "JEE Main / MHT CET",
+    "branches": [
+      {
+        "name": "Computer Engineering",
+        "general_cutoff": 25000,
+        "obc_cutoff": 12000
+      },
+      {
+        "name": "Information Technology",
+        "general_cutoff": 32000,
+        "obc_cutoff": 15500
+      },
+      {
+        "name": "Electronics and Telecommunication Engineering",
+        "general_cutoff": 48000,
+        "obc_cutoff": 24000
+      },
+      {
+        "name": "Electrical Engineering",
+        "general_cutoff": 62000,
+        "obc_cutoff": 31500
+      },
+      {
+        "name": "Mechanical Engineering",
+        "general_cutoff": 72000,
+        "obc_cutoff": 37000
+      },
+      {
+        "name": "Instrumentation and Control Engineering",
+        "general_cutoff": 55000,
+        "obc_cutoff": 28000
+      }
+    ]
+  },
+  {
+    "college": "Sinhgad College of Engineering (SCOE), Pune",
+    "city": "Pune",
+    "type": "Private",
+    "admission": "JEE Main / MHT CET",
+    "branches": [
+      {
+        "name": "Computer Engineering",
+        "general_cutoff": 42000,
+        "obc_cutoff": 20500
+      },
+      {
+        "name": "Information Technology",
+        "general_cutoff": 50000,
+        "obc_cutoff": 25500
+      },
+      {
+        "name": "Electronics and Telecommunication Engineering",
+        "general_cutoff": 65000,
+        "obc_cutoff": 33000
+      },
+      {
+        "name": "Electrical Engineering",
+        "general_cutoff": 82000,
+        "obc_cutoff": 42000
+      },
+      {
+        "name": "Mechanical Engineering",
+        "general_cutoff": 92000,
+        "obc_cutoff": 48000
+      },
+      {
+        "name": "Civil Engineering",
+        "general_cutoff": 100000,
+        "obc_cutoff": 56000
+      }
+    ]
+  },
+  {
+    "college": "Pimpri Chinchwad College of Engineering (PCCOE), Pune",
+    "city": "Pune",
+    "type": "Private",
+    "admission": "JEE Main / MHT CET",
+    "branches": [
+      {
+        "name": "Computer Engineering",
+        "general_cutoff": 38000,
+        "obc_cutoff": 18500
+      },
+      {
+        "name": "Information Technology",
+        "general_cutoff": 45000,
+        "obc_cutoff": 22500
+      },
+      {
+        "name": "Electronics and Telecommunication Engineering",
+        "general_cutoff": 62000,
+        "obc_cutoff": 31500
+      },
+      {
+        "name": "Electrical Engineering",
+        "general_cutoff": 78000,
+        "obc_cutoff": 40000
+      },
+      {
+        "name": "Mechanical Engineering",
+        "general_cutoff": 88000,
+        "obc_cutoff": 45500
+      },
+      {
+        "name": "Civil Engineering",
+        "general_cutoff": 120000,
+        "obc_cutoff": 53000
+      }
+    ]
+  },
+
+  {
+    "college": "Dr. D.Y. Patil Institute of Technology (DY Patil), Pune",
+    "city": "Pune",
+    "type": "Private",
+    "admission": "JEE Main / MHT CET",
+    "branches": [
+      {
+        "name": "Computer Engineering",
+        "general_cutoff": 48000,
+        "obc_cutoff": 24000
+      },
+      {
+        "name": "Information Technology",
+        "general_cutoff": 55000,
+        "obc_cutoff": 28000
+      },
+      {
+        "name": "Electronics and Telecommunication Engineering",
+        "general_cutoff": 70000,
+        "obc_cutoff": 36000
+      },
+      {
+        "name": "Mechanical Engineering",
+        "general_cutoff": 92000,
+        "obc_cutoff": 48000
+      },
+      {
+        "name": "Civil Engineering",
+        "general_cutoff": 110000,
+        "obc_cutoff": 58000
+      },
+      {
+        "name": "Artificial Intelligence and Machine Learning",
+        "general_cutoff": 52000,
+        "obc_cutoff": 26500
+      }
+    ]
+  },
+  {
+    "college": "Vishwakarma Institute of Information Technology (VIIT), Pune",
+    "city": "Pune",
+    "type": "Private",
+    "admission": "JEE Main / MHT CET",
+    "branches": [
+      {
+        "name": "Computer Engineering",
+        "general_cutoff": 30000,
+        "obc_cutoff": 14500
+      },
+      {
+        "name": "Information Technology",
+        "general_cutoff": 36000,
+        "obc_cutoff": 17500
+      },
+      {
+        "name": "Electronics and Telecommunication Engineering",
+        "general_cutoff": 52000,
+        "obc_cutoff": 26500
+      },
+      {
+        "name": "Mechanical Engineering",
+        "general_cutoff": 72000,
+        "obc_cutoff": 37000
+      }
+    ]
+  },
+  {
+    "college": "AISSMS College of Engineering (AISSMSCOE), Pune",
+    "city": "Pune",
+    "type": "Private",
+    "admission": "JEE Main / MHT CET",
+    "branches": [
+      {
+        "name": "Computer Engineering",
+        "general_cutoff": 35000,
+        "obc_cutoff": 17000
+      },
+      {
+        "name": "Information Technology",
+        "general_cutoff": 42000,
+        "obc_cutoff": 20500
+      },
+      {
+        "name": "Electronics and Telecommunication Engineering",
+        "general_cutoff": 58000,
+        "obc_cutoff": 29500
+      },
+      {
+        "name": "Electrical Engineering",
+        "general_cutoff": 72000,
+        "obc_cutoff": 37000
+      },
+      {
+        "name": "Mechanical Engineering",
+        "general_cutoff": 82000,
+        "obc_cutoff": 42000
+      },
+      {
+        "name": "Civil Engineering",
+        "general_cutoff": 95000,
+        "obc_cutoff": 50000
+      }
+    ]
+  },
+
+  {
+    "college": "MAEER's MIT College of Engineering (MITCOE), Pune",
+    "city": "Pune",
+    "type": "Private",
+    "admission": "JEE Main / MHT CET",
+    "branches": [
+      {
+        "name": "Computer Engineering",
+        "general_cutoff": 32000,
+        "obc_cutoff": 15500
+      },
+      {
+        "name": "Information Technology",
+        "general_cutoff": 39000,
+        "obc_cutoff": 19000
+      },
+      {
+        "name": "Electronics and Telecommunication Engineering",
+        "general_cutoff": 55000,
+        "obc_cutoff": 28000
+      },
+      {
+        "name": "Electrical Engineering",
+        "general_cutoff": 70000,
+        "obc_cutoff": 36000
+      },
+      {
+        "name": "Mechanical Engineering",
+        "general_cutoff": 78000,
+        "obc_cutoff": 40000
+      },
+      {
+        "name": "Civil Engineering",
+        "general_cutoff": 92000,
+        "obc_cutoff": 48000
+      },
+      { "name": "Data Science", "general_cutoff": 35000, "obc_cutoff": 17000 }
+    ]
+  },
+  {
+    "college": "NBN Sinhgad School of Engineering, Pune",
+    "city": "Pune",
+    "type": "Private",
+    "admission": "JEE Main / MHT CET",
+    "branches": [
+      {
+        "name": "Computer Engineering",
+        "general_cutoff": 55000,
+        "obc_cutoff": 28000
+      },
+      {
+        "name": "Information Technology",
+        "general_cutoff": 62000,
+        "obc_cutoff": 31500
+      },
+      {
+        "name": "Electronics and Telecommunication Engineering",
+        "general_cutoff": 78000,
+        "obc_cutoff": 40000
+      },
+      {
+        "name": "Mechanical Engineering",
+        "general_cutoff": 95000,
+        "obc_cutoff": 50000
+      },
+      {
+        "name": "Civil Engineering",
+        "general_cutoff": 115000,
+        "obc_cutoff": 60000
+      }
+    ]
+  },
+  {
+    "college": "Indira College of Engineering and Management (ICEM), Pune",
+    "city": "Pune",
+    "type": "Private",
+    "admission": "JEE Main / MHT CET",
+    "branches": [
+      {
+        "name": "Computer Engineering",
+        "general_cutoff": 62000,
+        "obc_cutoff": 31500
+      },
+      {
+        "name": "Information Technology",
+        "general_cutoff": 70000,
+        "obc_cutoff": 36000
+      },
+      {
+        "name": "Electronics and Telecommunication Engineering",
+        "general_cutoff": 85000,
+        "obc_cutoff": 44000
+      },
+      {
+        "name": "Mechanical Engineering",
+        "general_cutoff": 102000,
+        "obc_cutoff": 53000
+      },
+      {
+        "name": "Civil Engineering",
+        "general_cutoff": 120000,
+        "obc_cutoff": 65000
+      }
+    ]
+  },
+
+  {
+    "college": "Modern Education Society's College of Engineering (MESCOE), Pune",
+    "city": "Pune",
+    "type": "Private",
+    "admission": "JEE Main / MHT CET",
+    "branches": [
+      {
+        "name": "Computer Engineering",
+        "general_cutoff": 52000,
+        "obc_cutoff": 26500
+      },
+      {
+        "name": "Information Technology",
+        "general_cutoff": 60000,
+        "obc_cutoff": 30500
+      },
+      {
+        "name": "Electronics and Telecommunication Engineering",
+        "general_cutoff": 75000,
+        "obc_cutoff": 38500
+      },
+      {
+        "name": "Mechanical Engineering",
+        "general_cutoff": 92000,
+        "obc_cutoff": 48000
+      }
+    ]
+  },
+  {
+    "college": "Zeal College of Engineering and Research, Pune",
+    "city": "Pune",
+    "type": "Private",
+    "admission": "JEE Main / MHT CET",
+    "branches": [
+      {
+        "name": "Computer Engineering",
+        "general_cutoff": 72000,
+        "obc_cutoff": 37000
+      },
+      {
+        "name": "Information Technology",
+        "general_cutoff": 80000,
+        "obc_cutoff": 41000
+      },
+      {
+        "name": "Electronics and Telecommunication Engineering",
+        "general_cutoff": 95000,
+        "obc_cutoff": 50000
+      },
+      {
+        "name": "Mechanical Engineering",
+        "general_cutoff": 115000,
+        "obc_cutoff": 60000
+      },
+      {
+        "name": "Civil Engineering",
+        "general_cutoff": 130000,
+        "obc_cutoff": 70000
+      }
+    ]
+  },
+  {
+    "college": "Sinhgad Institute of Technology (SIT), Pune",
+    "city": "Pune",
+    "type": "Private",
+    "admission": "JEE Main / MHT CET",
+    "branches": [
+      {
+        "name": "Computer Engineering",
+        "general_cutoff": 58000,
+        "obc_cutoff": 29500
+      },
+      {
+        "name": "Information Technology",
+        "general_cutoff": 66000,
+        "obc_cutoff": 34000
+      },
+      {
+        "name": "Electronics and Telecommunication Engineering",
+        "general_cutoff": 82000,
+        "obc_cutoff": 42000
+      },
+      {
+        "name": "Mechanical Engineering",
+        "general_cutoff": 98000,
+        "obc_cutoff": 51000
+      },
+      {
+        "name": "Civil Engineering",
+        "general_cutoff": 118000,
+        "obc_cutoff": 62000
+      }
+    ]
+  }
+]
